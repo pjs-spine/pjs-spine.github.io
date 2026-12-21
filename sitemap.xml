@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://pjs513-ai.github.io/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://pjs513-ai.github.io/logo.jpg</image:loc>
+      <image:title>박종수신경외과의원 로고</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pjs513-ai.github.io/desk.jpg</image:loc>
+      <image:title>박종수신경외과의원 접수 데스크</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pjs513-ai.github.io/doctor.jpg</image:loc>
+      <image:title>박종수 대표원장</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pjs513-ai.github.io/entrance.jpg</image:loc>
+      <image:title>정문 입구</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pjs513-ai.github.io/lounge.jpg</image:loc>
+      <image:title>대기실</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pjs513-ai.github.io/building.jpg</image:loc>
+      <image:title>상일빌딩 건물 외관</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pjs513-ai.github.io/parking_slide.jpg</image:loc>
+      <image:title>주차위치 안내</image:title>
+    </image:image>
+  </url>
+</urlset>

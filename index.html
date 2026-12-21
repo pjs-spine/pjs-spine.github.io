@@ -1,0 +1,987 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="서울 강동구 명일역 3번 출구 도보 1분, 박종수신경외과의원 공식 홈페이지. 고려대학교 의학박사 신경외과 전문의 대표원장 책임진료. 허리·목디스크, 척추관 협착증, 관절 통증, 도수치료, 체외충격파, 일요일·공휴일 진료." />
+  <meta name="keywords" content="박종수신경외과, 박종수신경외과의원, 명일역 신경외과, 명일역 정형외과, 강동구 신경외과, 강동구 도수치료, 일요일 진료 병원, 공휴일 진료 병원" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="박종수신경외과의원 | 명일역 척추·관절·통증 클리닉" />
+  <meta property="og:description" content="고려대 의학박사 대표원장 책임진료 · 신경외과·정형외과·재활의학과 · 월화수금 09:00~19:30 / 토일공휴일 09:00~13:30" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalClinic",
+    "name": "박종수신경외과의원",
+    "telephone": "+82-2-476-0199",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "양재대로 1638 상일빌딩 5층",
+      "addressLocality": "강동구",
+      "addressRegion": "서울특별시",
+      "postalCode": "05266",
+      "addressCountry": "KR"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 37.5516862,
+      "longitude": 127.1443857
+    },
+    "medicalSpecialty": ["Neurosurgery", "Orthopedic", "PhysicalMedicineAndRehabilitation", "PainManagement"],
+    "openingHours": ["Mo,Tu,We,Fr 09:00-19:30", "Sa,Su 09:00-13:30"]
+  }
+  </script>
+  <title>박종수신경외과의원 | 명일역 척추·관절·통증 클리닉</title>
+  <style>
+    /*
+      Design Exploration (own-look.md):
+      1. Warm Limestone & Clinic White: Inspired by the clinic's real marble reception desk and soft indirect ceiling lighting (#F6F5F2 stone ground, #FFFFFF surface, #1D232A slate ink).
+      2. Deep Korea-University Crimson & Slate: Grounded in the clinic's shield emblem (#8B1E2E crimson accent, #2A323B structural charcoal).
+      3. Glass & Steel Directory Board: Clear glass door transparency with crisp typographic schedules.
+      -> Chosen: #1 Warm Limestone & Clinic White + Deep Crimson Accent. Feels like stepping directly into the real clinic lobby at Sangil Building 5F.
+    */
+    :root {
+      --bg: #f6f5f2;
+      --surface: #ffffff;
+      --surface-soft: #efede8;
+      --ink: #1b2026;
+      --ink-muted: #525c66;
+      --accent: #8b1e2e;
+      --accent-soft: #f9eef0;
+      --border: #e0ddd6;
+      --shadow: 0 8px 28px rgba(27, 32, 38, 0.06);
+      --radius: 16px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #14171b;
+        --surface: #1d2228;
+        --surface-soft: #262c34;
+        --ink: #f1f3f5;
+        --ink-muted: #a8b2bd;
+        --accent: #d94a5e;
+        --accent-soft: rgba(217, 74, 94, 0.14);
+        --border: #2f3640;
+        --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.62;
+      padding-bottom: calc(82px + env(safe-area-inset-bottom));
+      overflow-x: hidden;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    /* Top Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: color-mix(in srgb, var(--surface) 92%, transparent);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      height: 62px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .brand-logo {
+      height: 36px;
+      width: auto;
+      border-radius: 6px;
+      object-fit: contain;
+      background: #fff;
+      padding: 2px 4px;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .brand-name {
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .brand-sub {
+      font-size: 11px;
+      color: var(--ink-muted);
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      display: none;
+      gap: 22px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink-muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .header-tel {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 600;
+      min-height: 38px;
+      white-space: nowrap;
+    }
+
+    @media (min-width: 780px) {
+      .nav-links {
+        display: flex;
+      }
+    }
+
+    /* Hero */
+    .hero {
+      padding: 20px 0 28px;
+    }
+
+    .hero-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+
+    @media (min-width: 820px) {
+      .hero-card {
+        grid-template-columns: 1.05fr 1fr;
+        align-items: stretch;
+      }
+    }
+
+    .hero-media {
+      position: relative;
+      min-height: 240px;
+      background: #222;
+    }
+
+    .hero-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      max-height: 400px;
+    }
+
+    .hero-body {
+      padding: 24px 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 14px;
+    }
+
+    @media (min-width: 820px) {
+      .hero-body {
+        padding: 36px 34px;
+      }
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .badge.neutral {
+      background: var(--surface-soft);
+      color: var(--ink-muted);
+    }
+
+    .hero-title {
+      margin: 0;
+      font-family: 'Hahmlet', 'Pretendard', serif;
+      font-size: clamp(23px, 4vw, 31px);
+      line-height: 1.32;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-desc {
+      margin: 0;
+      font-size: 15px;
+      color: var(--ink-muted);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 4px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 46px;
+      padding: 0 18px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: transform 0.12s ease, opacity 0.15s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .btn-outline {
+      background: var(--surface-soft);
+      color: var(--ink);
+      border-color: var(--border);
+    }
+
+    /* Quick Info Strip */
+    .quick-strip {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      margin-bottom: 34px;
+    }
+
+    @media (min-width: 720px) {
+      .quick-strip {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .quick-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .quick-label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .quick-value {
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .quick-sub {
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    /* Section */
+    .section {
+      padding: 26px 0;
+    }
+
+    .section-head {
+      margin-bottom: 18px;
+    }
+
+    .section-title {
+      margin: 0 0 6px;
+      font-family: 'Hahmlet', 'Pretendard', serif;
+      font-size: clamp(20px, 3vw, 25px);
+      letter-spacing: -0.02em;
+    }
+
+    .section-sub {
+      margin: 0;
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+
+    /* Doctor Section */
+    .doctor-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 20px;
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 22px;
+      align-items: center;
+    }
+
+    @media (min-width: 760px) {
+      .doctor-card {
+        grid-template-columns: 300px 1fr;
+        padding: 28px;
+        gap: 30px;
+      }
+    }
+
+    .doctor-photo {
+      width: 100%;
+      max-height: 360px;
+      object-fit: cover;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+    }
+
+    .doctor-quote {
+      margin: 0 0 14px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: var(--surface-soft);
+      font-family: 'Hahmlet', 'Pretendard', serif;
+      font-size: 15px;
+      line-height: 1.65;
+    }
+
+    .career-list {
+      margin: 0;
+      padding-left: 18px;
+      display: grid;
+      gap: 6px;
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+
+    .career-list strong {
+      color: var(--ink);
+    }
+
+    /* Clinics Tabs */
+    .tab-row {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      margin-bottom: 16px;
+      min-width: 0;
+    }
+
+    .tab-btn {
+      flex: 0 0 auto;
+      min-height: 44px;
+      padding: 0 18px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink-muted);
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .tab-btn.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+
+    .clinic-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    @media (min-width: 720px) {
+      .clinic-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .clinic-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+    }
+
+    .clinic-card h3 {
+      margin: 0 0 8px;
+      font-size: 17px;
+    }
+
+    .clinic-card p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+
+    /* Gallery */
+    .gallery-stage {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    .gallery-main {
+      position: relative;
+      background: #111;
+    }
+
+    .gallery-main img {
+      width: 100%;
+      height: 290px;
+      object-fit: cover;
+    }
+
+    @media (min-width: 760px) {
+      .gallery-main img {
+        height: 430px;
+      }
+    }
+
+    .gallery-caption {
+      padding: 14px 18px;
+      font-size: 14px;
+      font-weight: 600;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .gallery-thumbs {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      padding: 12px;
+    }
+
+    .thumb-btn {
+      padding: 0;
+      border: 2px solid transparent;
+      border-radius: 10px;
+      overflow: hidden;
+      cursor: pointer;
+      background: none;
+      min-height: 58px;
+    }
+
+    .thumb-btn.active {
+      border-color: var(--accent);
+    }
+
+    .thumb-btn img {
+      width: 100%;
+      height: 62px;
+      object-fit: cover;
+    }
+
+    /* Hours & Map */
+    .info-split {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 820px) {
+      .info-split {
+        grid-template-columns: 1fr 1.1fr;
+      }
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .hours-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+
+    .hours-table th,
+    .hours-table td {
+      padding: 10px 4px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+    }
+
+    .hours-table td:last-child {
+      text-align: right;
+      font-weight: 600;
+    }
+
+    .hours-table tr:last-child th,
+    .hours-table tr:last-child td {
+      border-bottom: 0;
+    }
+
+    .closed-day {
+      color: var(--accent);
+    }
+
+    .map-frame {
+      width: 100%;
+      height: 240px;
+      border: 0;
+      border-radius: 12px;
+      margin: 12px 0;
+      background: var(--surface-soft);
+    }
+
+    /* Accordion for Non-insured Fee */
+    details.fee-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 20px;
+    }
+
+    details.fee-box summary {
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      min-height: 36px;
+    }
+
+    .fee-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 12px;
+      font-size: 13px;
+    }
+
+    .fee-table th,
+    .fee-table td {
+      padding: 8px 4px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .fee-table td:last-child {
+      text-align: right;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    /* Footer */
+    footer {
+      padding: 28px 0 18px;
+      font-size: 12px;
+      color: var(--ink-muted);
+      text-align: center;
+    }
+
+    /* Bottom Sticky Bar */
+    .mobile-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 50;
+      background: color-mix(in srgb, var(--surface) 95%, transparent);
+      backdrop-filter: blur(12px);
+      border-top: 1px solid var(--border);
+      padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    @media (min-width: 820px) {
+      .mobile-bar {
+        display: none;
+      }
+      body {
+        padding-bottom: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <img src="logo.jpg" alt="박종수신경외과의원 로고" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-name">박종수신경외과의원</span>
+          <span class="brand-sub">신경외과 · 정형외과 · 재활의학과 · 통증클리닉</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="주요 메뉴">
+        <a href="#doctor">의료진 소개</a>
+        <a href="#safe-care">안심 진료</a>
+        <a href="#clinics">주요 진료</a>
+        <a href="#gallery">병원 둘러보기</a>
+        <a href="#location">진료시간 · 주차 · 오시는 길</a>
+      </nav>
+
+      <a href="tel:02-476-0199" class="header-tel">02-476-0199</a>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero">
+      <div class="hero-card">
+        <div class="hero-media">
+          <img src="desk.jpg" alt="박종수신경외과의원 접수 데스크" />
+        </div>
+        <div class="hero-body">
+          <div class="badge-row">
+            <span class="badge">명일역 3번 출구 도보 1분</span>
+            <span class="badge neutral">일요일·공휴일 정상진료</span>
+          </div>
+          <h1 class="hero-title">고려대학교 의학박사 대표원장의<br />척추·관절 책임진료</h1>
+          <p class="hero-desc">
+            2016년 개원 이후 강동구 명일동에서 신경외과 전문의와 재활의학과 전문의가 함께 진료합니다.
+            통증의 원인을 알기 쉽게 설명하고 안전하게 치료합니다.
+          </p>
+          <div class="hero-actions">
+            <a href="tel:02-476-0199" class="btn btn-primary">전화 문의 · 02-476-0199</a>
+            <a href="#location" class="btn btn-outline">진료시간 · 오시는 길</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="quick-strip" aria-label="핵심 안내">
+      <div class="quick-item">
+        <span class="quick-label">진료시간</span>
+        <span class="quick-value">월·화·수·금 09:00 ~ 19:30</span>
+        <span class="quick-sub">토·일·공휴일 09:00~13:30 · 목요일 휴진</span>
+      </div>
+      <div class="quick-item">
+        <span class="quick-label">협진 전문의</span>
+        <span class="quick-value">신경외과 · 재활의학과</span>
+        <span class="quick-sub">진단부터 비수술·재활까지 원스톱 케어</span>
+      </div>
+      <div class="quick-item">
+        <span class="quick-label">위치</span>
+        <span class="quick-value">양재대로 1638 상일빌딩 5층</span>
+        <span class="quick-sub">5호선 명일역 3번 출구 바로 앞</span>
+      </div>
+    </section>
+
+    <section id="doctor" class="section">
+      <div class="section-head">
+        <h2 class="section-title">의료진 소개</h2>
+        <p class="section-sub">환자분의 통증에 공감하며, 꼭 필요한 치료만 정직하게 권해드립니다.</p>
+      </div>
+      <div class="doctor-card">
+        <img src="doctor.jpg" alt="박종수 대표원장" class="doctor-photo" style="object-position:center top;" />
+        <div>
+          <blockquote class="doctor-quote">
+            “예상치 못한 순간에 좋은 인연이 찾아오듯, 저희 병원을 찾아주신 것도 큰 의미가 있는 선택이라 생각합니다. 그 기대에 걸맞은 진료와 품격 있는 의료 서비스를 위해 언제나 최선을 다하겠습니다.”
+          </blockquote>
+          <ul class="career-list">
+            <li><strong>박종수 대표원장</strong> · 고려대학교 의과대학 졸업 · 의학석사 · 의학박사</li>
+            <li>보건복지부 인증 신경외과 전문의 · 이대목동병원·강동경희대병원 외래교수</li>
+            <li>대한신경외과학회·대한척추신경외과학회 정회원 · 미국 CNS 회원</li>
+            <li><strong>풍부한 시술 경험</strong> 중재적 척추신경차단술 30,000례 이상 · 비수술적 척추 신경성형술 3,000례 이상 · 고주파 수핵감압술·척추내시경 1,000례 이상</li>
+          </ul>
+          <details class="fee-box" style="margin-top:14px;padding:12px 14px;">
+            <summary style="font-size:13px;">
+              <span>상세 경력 · 학회 · 논문 보기</span>
+              <span style="color:var(--accent);">펼쳐보기 ▾</span>
+            </summary>
+            <div style="margin-top:10px;font-size:12.5px;color:var(--ink-muted);line-height:1.6;">
+              <p style="margin:0 0 8px;"><strong>주요 경력</strong> · 이대목동병원 신경외과 전공의 수료 · 강남나누리·수원나누리·더조은·인성병원 신경외과 과장 · 대한척추변형연구회·바른척추연구회·대한근골격계초음파학회·멘사코리아 회원 · 2013 세브란스·KOMISS·미국 CNS 수료 및 발표</p>
+              <p style="margin:0;"><strong>주요 논문</strong> · Expression of matrix metalloproteinase-2 and -9 in human ligamentum flavum cells · Recurrence Rate after Herniotomy only versus Discectomy in Lumbar Disc Herniation · Aneurysms of distal posterior inferior cerebellar artery · The Syndrome of the Trephined Misunderstood as Parkinsonism</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="safe-care" class="section">
+      <div class="section-head">
+        <h2 class="section-title">박종수신경외과 안심 진료 원칙</h2>
+        <p class="section-sub">원내에서 환자분들께 약속드리는 안전한 비수술·감염 예방 기준입니다.</p>
+      </div>
+      <div class="clinic-grid">
+        <div class="clinic-card">
+          <h3>뼈주사가 아닙니다 · 신경치료주사</h3>
+          <p>스테로이드를 사용하지 않고, 신경과 지배 근육의 염증·유착을 제거해 혈액순환과 자가 회복을 돕는 근본 원인 치료를 시행합니다.</p>
+        </div>
+        <div class="clinic-card">
+          <h3>멸균소독 일회용 특수 바늘 사용</h3>
+          <p>병원 감염 걱정 없이 안전하게 치료받으실 수 있도록 모든 시술·주사 치료에 멸균 소독된 일회용 특수 바늘만을 사용합니다.</p>
+        </div>
+      </div>
+      <details class="fee-box" style="margin-top:12px;">
+        <summary>
+          <span>원내 안내 화면 자세히 보기 (신경치료주사 · 일회용 바늘 · 공휴일 안내)</span>
+          <span style="font-size:13px;color:var(--accent);">펼쳐보기 ▾</span>
+        </summary>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin-top:12px;">
+          <img src="nerve_shot_1.jpg" alt="신경치료주사 안내 1" style="border-radius:10px;border:1px solid var(--border);" />
+          <img src="nerve_shot_2.jpg" alt="신경치료주사 안내 2" style="border-radius:10px;border:1px solid var(--border);" />
+          <img src="needle_safe.jpg" alt="일회용 특수 바늘 안내" style="border-radius:10px;border:1px solid var(--border);" />
+          <img src="holiday_notice.jpg" alt="공휴일 진료 안내" style="border-radius:10px;border:1px solid var(--border);" />
+        </div>
+      </details>
+    </section>
+
+    <section id="clinics" class="section">
+      <div class="section-head">
+        <h2 class="section-title">주요 진료 안내</h2>
+        <p class="section-sub">과목별 전문 클리닉을 눌러 자세한 진료 내용을 확인하세요.</p>
+      </div>
+
+      <div class="tab-row" role="tablist">
+        <button class="tab-btn active" data-tab="spine" role="tab" aria-selected="true">척추 질환</button>
+        <button class="tab-btn" data-tab="joint" role="tab" aria-selected="false">관절 · 도수 · 충격파</button>
+        <button class="tab-btn" data-tab="special" role="tab" aria-selected="false">신경통 · 자보 · 재활</button>
+      </div>
+
+      <div id="tab-spine" class="clinic-grid">
+        <div class="clinic-card">
+          <h3>허리·목 디스크 &amp; 척추관 협착증</h3>
+          <p>정밀 진단을 바탕으로 급성기 통증 조절부터 근본적인 척추 안정화 치료까지 단계별로 진행합니다.</p>
+        </div>
+        <div class="clinic-card">
+          <h3>비수술 척추 시술</h3>
+          <p>신경차단술, 경막외 신경성형술, 척추성형술, 고주파 열치료술 등 수술 부담을 줄인 비수술 치료를 시행합니다.</p>
+        </div>
+      </div>
+
+      <div id="tab-joint" class="clinic-grid" hidden>
+        <div class="clinic-card">
+          <h3>어깨·무릎·손목·발목 관절 통증</h3>
+          <p>고해상도 근골격 초음파 진단으로 오십견, 회전근개 질환, 테니스엘보, 무릎 관절염을 정확히 살핍니다.</p>
+        </div>
+        <div class="clinic-card">
+          <h3>도수치료 · 체외충격파 · 증식치료</h3>
+          <p>전문 치료사의 1:1 맞춤 도수치료와 체외충격파(ESWT), 프롤로 증식치료로 통증 재발을 줄입니다.</p>
+        </div>
+      </div>
+
+      <div id="tab-special" class="clinic-grid" hidden>
+        <div class="clinic-card">
+          <h3>두통 · 어지럼증 · 신경병증</h3>
+          <p>경추성 두통, 어지럼증, 대상포진 후 신경통, 삼차신경통 등 신경계 통증을 세심하게 진료합니다.</p>
+        </div>
+        <div class="clinic-card">
+          <h3>자동차보험 · 교통사고 · 수액치료</h3>
+          <p>교통사고 후유증 집중 치료 및 수술 후 재활, 피로 회복 수액치료를 제공합니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section">
+      <div class="section-head">
+        <h2 class="section-title">병원 둘러보기</h2>
+        <p class="section-sub">명일역 3번 출구 앞 상일빌딩 5층, 쾌적하게 새로 단장한 공간을 미리 만나보세요.</p>
+      </div>
+      <div class="gallery-stage">
+        <div class="gallery-main">
+          <img id="gallery-active-img" src="desk.jpg" alt="박종수신경외과의원 접수 데스크" />
+        </div>
+        <div id="gallery-active-cap" class="gallery-caption">접수 데스크 · 밝고 정돈된 원내 로비</div>
+        <div class="gallery-thumbs">
+          <button class="thumb-btn active" data-src="desk.jpg" data-cap="접수 데스크 · 밝고 정돈된 원내 로비">
+            <img src="desk.jpg" alt="접수 데스크 썸네일" />
+          </button>
+          <button class="thumb-btn" data-src="entrance.jpg" data-cap="정문 입구 · 상일빌딩 5층 501호">
+            <img src="entrance.jpg" alt="정문 입구 썸네일" />
+          </button>
+          <button class="thumb-btn" data-src="lounge.jpg" data-cap="대기실 · 편안하게 쉬실 수 있는 소파와 라운지">
+            <img src="lounge.jpg" alt="대기실 썸네일" />
+          </button>
+          <button class="thumb-btn" data-src="building.jpg" data-cap="건물 외관 · 명일역 3번 출구 바로 앞 상일빌딩">
+            <img src="building.jpg" alt="건물 외관 썸네일" />
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="location" class="section">
+      <div class="section-head">
+        <h2 class="section-title">진료시간 · 오시는 길</h2>
+        <p class="section-sub">주말(토·일)과 공휴일에도 오전 9시부터 오후 1시 30분까지 진료합니다.</p>
+      </div>
+
+      <div class="info-split">
+        <div class="panel">
+          <h3 style="margin:0 0 12px;font-size:17px;">진료시간 안내</h3>
+          <table class="hours-table">
+            <tr><th>월 · 화 · 수 · 금</th><td>09:00 ~ 19:30</td></tr>
+            <tr><th>점심시간 (평일)</th><td>13:00 ~ 14:00</td></tr>
+            <tr><th class="closed-day">목요일</th><td class="closed-day">정기 휴진</td></tr>
+            <tr><th>토요일 · 일요일</th><td>09:00 ~ 13:30</td></tr>
+            <tr><th>공휴일</th><td>09:00 ~ 13:30</td></tr>
+          </table>
+          <p style="margin:14px 0 0;font-size:13px;color:var(--ink-muted);line-height:1.6;">
+            · <strong>접수 마감: 진료 종료 1시간 전까지</strong><br />
+            · 토·일·공휴일은 점심시간 없이 진료 (12/25 성탄절 · 1/1 신정 정상진료 09:00~13:30)<br />
+            · 문의 및 예약: <strong style="color:var(--ink);">02-476-0199</strong>
+          </p>
+        </div>
+
+        <div class="panel">
+          <h3 style="margin:0 0 6px;font-size:17px;">오시는 길 · 주차 안내</h3>
+          <p style="margin:0;font-size:14px;color:var(--ink-muted);">
+            서울특별시 강동구 양재대로 1638 상일빌딩 5층 (명일역 3번 출구 도보 1분)
+          </p>
+          <iframe
+            class="map-frame"
+            title="박종수신경외과의원 위치 지도"
+            src="https://maps.google.com/maps?q=37.551686,127.144386&z=16&output=embed">
+          </iframe>
+          <p style="margin:0 0 10px;font-size:13px;color:var(--ink-muted);line-height:1.55;">
+            · <strong>주차 위치:</strong> 명일역 3번 출구 끼고 우회전<br />
+            · <strong>SUV 차량 안내:</strong> 기계식 주차가 불가하므로 병원으로 별도 문의해 주세요 (<strong style="color:var(--ink);">02-476-0199</strong>)
+          </p>
+          <details class="fee-box" style="margin-bottom:12px;padding:10px 14px;">
+            <summary style="font-size:13px;">
+              <span>주차장 약도 · 입구 사진 보기</span>
+              <span style="color:var(--accent);">펼쳐보기 ▾</span>
+            </summary>
+            <img src="parking_slide.jpg" alt="박종수신경외과의원 주차위치 안내" style="margin-top:10px;border-radius:10px;border:1px solid var(--border);" />
+          </details>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <a href="https://maps.google.com/?cid=7346238374620592848" class="btn btn-outline" style="flex:1;">구글 지도로 길찾기</a>
+            <a href="https://g.page/r/CdB6mjLhFPNlEBM/review" class="btn btn-primary" style="flex:1;">구글 리뷰 남기기</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:6px;">
+      <details class="fee-box">
+        <summary>
+          <span>비급여 진료비용 안내 (심평원 공개 기준)</span>
+          <span style="font-size:13px;color:var(--accent);">펼쳐보기 ▾</span>
+        </summary>
+        <table class="fee-table">
+          <tr><th>상급병실료 (1인실 / 2인실)</th><td>60,000원 / 30,000원</td></tr>
+          <tr><th>근골격·관절 초음파 검사</th><td>80,000원</td></tr>
+          <tr><th>체외충격파 치료 (근골격계)</th><td>70,000원 ~ 240,000원</td></tr>
+          <tr><th>증식치료 (사지관절부위)</th><td>50,000원 ~ 200,000원</td></tr>
+          <tr><th>신장분사 / 무통증 신호요법</th><td>40,000원 ~ 140,000원</td></tr>
+          <tr><th>경피적 / 내시경적 신경성형술</th><td>2,500,000원 / 5,000,000원</td></tr>
+          <tr><th>추간판내 고주파 열치료술</th><td>3,000,000원</td></tr>
+          <tr><th>제증명 (확인서 / 진단서 / 영상CD)</th><td>3,000원 / 20,000원 / 10,000원</td></tr>
+        </table>
+      </details>
+    </section>
+
+    <footer>
+      박종수신경외과의원 · 대표원장 박종수 · 서울특별시 강동구 양재대로 1638 상일빌딩 5층 · 02-476-0199
+    </footer>
+  </main>
+
+  <div class="mobile-bar">
+    <a href="tel:02-476-0199" class="btn btn-primary">전화 문의</a>
+    <a href="#location" class="btn btn-outline">진료시간 · 위치</a>
+  </div>
+
+  <script>
+    // Clinic category tabs
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab-btn').forEach(b => {
+          b.classList.remove('active');
+          b.setAttribute('aria-selected', 'false');
+        });
+        btn.classList.add('active');
+        btn.setAttribute('aria-selected', 'true');
+        const target = btn.dataset.tab;
+        ['spine', 'joint', 'special'].forEach(id => {
+          document.getElementById('tab-' + id).hidden = (id !== target);
+        });
+      });
+    });
+
+    // Photo gallery switcher
+    const mainImg = document.getElementById('gallery-active-img');
+    const mainCap = document.getElementById('gallery-active-cap');
+    document.querySelectorAll('.thumb-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.thumb-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        mainImg.src = btn.dataset.src;
+        mainCap.textContent = btn.dataset.cap;
+      });
+    });
+  </script>
+</body>
+</html>
