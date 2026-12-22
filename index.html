@@ -428,6 +428,35 @@
       color: var(--ink);
     }
 
+    .cred-detail {
+      margin-top: 12px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      line-height: 1.6;
+    }
+
+    .cred-block {
+      margin-bottom: 14px;
+    }
+
+    .cred-block:last-child {
+      margin-bottom: 0;
+    }
+
+    .cred-block > strong {
+      display: block;
+      margin-bottom: 4px;
+      font-size: 13px;
+      color: var(--ink);
+    }
+
+    .cred-list {
+      margin: 0;
+      padding-left: 16px;
+      display: grid;
+      gap: 3px;
+    }
+
     /* Clinics Tabs */
     .tab-row {
       display: flex;
@@ -758,19 +787,59 @@
             “예상치 못한 순간에 좋은 인연이 찾아오듯, 저희 병원을 찾아주신 것도 큰 의미가 있는 선택이라 생각합니다. 그 기대에 걸맞은 진료와 품격 있는 의료 서비스를 위해 언제나 최선을 다하겠습니다.”
           </blockquote>
           <ul class="career-list">
-            <li><strong>박종수 대표원장</strong> · 고려대학교 의과대학 졸업 · 의학석사 · 의학박사</li>
-            <li>보건복지부 인증 신경외과 전문의 · 이대목동병원·강동경희대병원 외래교수</li>
+            <li><strong>박종수 대표원장</strong> · 고려대학교 의과대학 졸업 · 의학석사(2010) · 의학박사(2018)</li>
+            <li>보건복지부 인증 신경외과 전문의(제2249호) · 의사면허 제84440호 · 이대목동병원·강동경희대병원 외래교수</li>
             <li>대한신경외과학회·대한척추신경외과학회 정회원 · 미국 CNS 회원</li>
-            <li><strong>풍부한 시술 경험</strong> 중재적 척추신경차단술 30,000례 이상 · 비수술적 척추 신경성형술 3,000례 이상 · 고주파 수핵감압술·척추내시경 1,000례 이상</li>
+            <li><strong>풍부한 시술·수술 경험</strong> 중재적 척추신경차단술 30,000례 이상 · 비수술적 척추 신경성형술 3,000례 이상 · 고주파 수핵감압술·척추내시경 1,000례 이상 · 추간판 절제술·감압술·척추유합술·경추인공디스크 1,000례 이상 집도</li>
           </ul>
           <details class="fee-box" style="margin-top:14px;padding:12px 14px;">
             <summary style="font-size:13px;">
               <span>상세 경력 · 학회 · 논문 보기</span>
               <span style="color:var(--accent);">펼쳐보기 ▾</span>
             </summary>
-            <div style="margin-top:10px;font-size:12.5px;color:var(--ink-muted);line-height:1.6;">
-              <p style="margin:0 0 8px;"><strong>주요 경력</strong> · 이대목동병원 신경외과 전공의 수료 · 강남나누리·수원나누리·더조은·인성병원 신경외과 과장 · 대한척추변형연구회·바른척추연구회·대한근골격계초음파학회·멘사코리아 회원 · 2013 세브란스·KOMISS·미국 CNS 수료 및 발표</p>
-              <p style="margin:0;"><strong>주요 논문</strong> · Expression of matrix metalloproteinase-2 and -9 in human ligamentum flavum cells · Recurrence Rate after Herniotomy only versus Discectomy in Lumbar Disc Herniation · Aneurysms of distal posterior inferior cerebellar artery · The Syndrome of the Trephined Misunderstood as Parkinsonism</p>
+            <div class="cred-detail">
+              <div class="cred-block">
+                <strong>학력 및 자격</strong>
+                <ul class="cred-list">
+                  <li>고려대학교 의과대학 의학과 학사 · 의학석사(2010.02) · 의학박사(2018.02)</li>
+                  <li>의사면허 제84440호 (2004.03) · 신경외과 전문의 제2249호 (2009.03)</li>
+                </ul>
+              </div>
+              <div class="cred-block">
+                <strong>주요 경력</strong>
+                <ul class="cred-list">
+                  <li>고려대학교 구로병원 수련의(인턴)</li>
+                  <li>이대목동병원 신경외과 전공의 수료 · 외래조교수</li>
+                  <li>세종특별자치시 공중보건의</li>
+                  <li>강남나누리병원 · 수원나누리병원 신경외과 과장</li>
+                  <li>더조은병원 · 인성병원 신경외과 과장</li>
+                  <li>2016.09 ~ 현재 박종수신경외과의원 대표원장</li>
+                </ul>
+              </div>
+              <div class="cred-block">
+                <strong>학회 · 교육 이수</strong>
+                <ul class="cred-list">
+                  <li>대한신경외과학회 정회원 · 대한척추신경외과학회 정회원 · 미국 Congress of Neurological Surgeons(CNS) 회원</li>
+                  <li>대한척추변형연구회 · 바른척추연구회 · 대한근골격계초음파학회 · 멘사코리아 회원</li>
+                  <li>2009 근막통증유발점 주사자극치료(TPI) 교육 이수 (대한신경외과학회)</li>
+                  <li>2010 IMS &amp; PENS 교육 이수</li>
+                  <li>2012 제52차 대한신경외과학회(KNS) 구연발표</li>
+                  <li>2013 세브란스 Practical Cadaver Workshop 이수</li>
+                  <li>2013 KOMISS Advanced Course of Percutaneous Endoscopic Spinal Surgery &amp; Cadaver Workshop 이수</li>
+                  <li>2013 미국 CNS Annual Meeting 학회 발표</li>
+                  <li>2014 치매 특별등급 교육 이수</li>
+                  <li>2015 대한신경외과 초음파 연구회 교육 이수</li>
+                </ul>
+              </div>
+              <div class="cred-block">
+                <strong>주요 논문</strong>
+                <ul class="cred-list">
+                  <li>Expression of matrix metalloproteinase-2 and -9 in human ligamentum flavum cells treated with tumor necrosis factor-α and interleukin-1β</li>
+                  <li>Recurrence Rate after Herniotomy only versus Discectomy in Lumbar Disc Herniation</li>
+                  <li>Aneurysms of distal posterior inferior cerebellar artery (의학석사 학위논문)</li>
+                  <li>The Syndrome of the Trephined Misunderstood as Parkinsonism</li>
+                </ul>
+              </div>
             </div>
           </details>
         </div>
