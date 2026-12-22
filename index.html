@@ -65,6 +65,9 @@
         --border: #2f3640;
         --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
       }
+      .btn-talktalk {
+        color: #4bd886;
+      }
     }
 
     * {
@@ -310,6 +313,12 @@
       background: var(--surface-soft);
       color: var(--ink);
       border-color: var(--border);
+    }
+
+    .btn-talktalk {
+      background: var(--surface);
+      color: #037a3c;
+      border-color: #03c75a;
     }
 
     /* Quick Info Strip */
@@ -691,8 +700,15 @@
       border-top: 1px solid var(--border);
       padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
       display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      padding: 10px 10px calc(10px + env(safe-area-inset-bottom));
+    }
+
+    .mobile-bar .btn {
+      padding: 0 8px;
+      font-size: 13px;
+      white-space: nowrap;
     }
 
     @media (min-width: 820px) {
@@ -750,6 +766,7 @@
           </p>
           <div class="hero-actions">
             <a href="https://m.booking.naver.com/booking/6/bizes/236425/items/3063219?theme=place&lang=ko&area=ple" target="_blank" rel="noopener" class="btn btn-primary" style="background:#03c75a;">네이버 예약하기</a>
+            <a href="https://talk.naver.com/wc379w" target="_blank" rel="noopener" class="btn btn-talktalk">네이버 톡톡 문의</a>
             <a href="tel:02-476-0199" class="btn btn-primary">전화 문의 · 02-476-0199</a>
             <a href="#location" class="btn btn-outline">진료시간 · 오시는 길</a>
           </div>
@@ -969,6 +986,10 @@
             · 토·일·공휴일은 점심시간 없이 진료 (12/25 성탄절 · 1/1 신정 정상진료 09:00~13:30)<br />
             · 문의 및 예약: <strong style="color:var(--ink);">02-476-0199</strong>
           </p>
+          <div style="margin-top:16px;padding-top:14px;border-top:1px dashed var(--border);display:flex;flex-wrap:wrap;align-items:center;gap:10px;">
+            <a href="https://talk.naver.com/wc379w" target="_blank" rel="noopener" class="btn btn-talktalk">네이버 톡톡 문의</a>
+            <span style="font-size:12.5px;color:var(--ink-muted);flex:1;min-width:200px;line-height:1.5;">진료시간 · 주차 · 예약 등 간단한 문의 전용입니다. (증상 진단 · 치료 상담은 내원 진료가 필요합니다.)</span>
+          </div>
         </div>
 
         <div class="panel">
@@ -1026,6 +1047,7 @@
   </main>
 
   <div class="mobile-bar">
+    <a href="https://talk.naver.com/wc379w" target="_blank" rel="noopener" class="btn btn-talktalk">톡톡 문의</a>
     <a href="https://m.booking.naver.com/booking/6/bizes/236425/items/3063219?theme=place&lang=ko&area=ple" target="_blank" rel="noopener" class="btn btn-primary" style="background:#03c75a;">네이버 예약</a>
     <a href="tel:02-476-0199" class="btn btn-primary">전화 문의</a>
   </div>
