@@ -537,12 +537,27 @@
     .gallery-main {
       position: relative;
       background: #111;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .gallery-main::before {
+      content: "";
+      position: absolute;
+      inset: -28px;
+      background: var(--gallery-bg, #111) center / cover no-repeat;
+      filter: blur(28px) brightness(0.42) saturate(1.05);
+      transform: scale(1.08);
     }
 
     .gallery-main img {
+      position: relative;
+      z-index: 1;
       width: 100%;
       height: 290px;
-      object-fit: cover;
+      object-fit: contain;
     }
 
     @media (min-width: 760px) {
@@ -560,9 +575,23 @@
 
     .gallery-thumbs {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
+      grid-template-columns: repeat(3, 1fr);
       gap: 8px;
       padding: 12px;
+    }
+
+    @media (min-width: 560px) {
+      .gallery-thumbs {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 10px;
+        padding: 14px;
+      }
+    }
+
+    @media (min-width: 840px) {
+      .gallery-thumbs {
+        grid-template-columns: repeat(6, 1fr);
+      }
     }
 
     .thumb-btn {
@@ -572,7 +601,8 @@
       overflow: hidden;
       cursor: pointer;
       background: none;
-      min-height: 58px;
+      display: block;
+      width: 100%;
     }
 
     .thumb-btn.active {
@@ -580,8 +610,10 @@
     }
 
     .thumb-btn img {
+      display: block;
       width: 100%;
-      height: 62px;
+      aspect-ratio: 4 / 3;
+      height: auto;
       object-fit: cover;
     }
 
@@ -949,17 +981,38 @@
         </div>
         <div id="gallery-active-cap" class="gallery-caption">접수 데스크 · 밝고 정돈된 원내 로비</div>
         <div class="gallery-thumbs">
-          <button class="thumb-btn active" data-src="desk.jpg" data-cap="접수 데스크 · 밝고 정돈된 원내 로비">
-            <img src="desk.jpg" alt="접수 데스크 썸네일" />
+          <button class="thumb-btn active" data-src="desk.jpg" data-alt="박종수신경외과의원 접수 데스크" data-cap="접수 데스크 · 밝고 정돈된 원내 로비">
+            <img src="desk.jpg" alt="박종수신경외과의원 접수 데스크" />
           </button>
-          <button class="thumb-btn" data-src="entrance.jpg" data-cap="정문 입구 · 상일빌딩 5층 501호">
-            <img src="entrance.jpg" alt="정문 입구 썸네일" />
+          <button class="thumb-btn" data-src="entrance.jpg" data-alt="박종수신경외과의원 정문 입구" data-cap="정문 입구 · 상일빌딩 5층 501호">
+            <img src="entrance.jpg" alt="박종수신경외과의원 정문 입구" />
           </button>
-          <button class="thumb-btn" data-src="lounge.jpg" data-cap="대기실 · 편안하게 쉬실 수 있는 소파와 라운지">
-            <img src="lounge.jpg" alt="대기실 썸네일" />
+          <button class="thumb-btn" data-src="lounge.jpg" data-alt="박종수신경외과의원 대기실" data-cap="대기실 · 편안하게 쉬실 수 있는 소파와 라운지">
+            <img src="lounge.jpg" alt="박종수신경외과의원 대기실" />
           </button>
-          <button class="thumb-btn" data-src="building.jpg" data-cap="건물 외관 · 명일역 3번 출구 바로 앞 상일빌딩">
-            <img src="building.jpg" alt="건물 외관 썸네일" />
+          <button class="thumb-btn" data-src="building.jpg" data-alt="박종수신경외과의원 건물 외관" data-cap="건물 외관 · 명일역 3번 출구 바로 앞 상일빌딩">
+            <img src="building.jpg" alt="박종수신경외과의원 건물 외관" />
+          </button>
+          <button class="thumb-btn" data-src="carm.jpg" data-alt="박종수신경외과의원 영상치료실 C-arm" data-cap="영상치료실 · C-arm 정밀 신경치료 공간">
+            <img src="carm.jpg" alt="박종수신경외과의원 영상치료실 C-arm" loading="lazy" />
+          </button>
+          <button class="thumb-btn" data-src="ultrasound.jpg" data-alt="박종수신경외과의원 처치실 초음파실" data-cap="처치실 · 초음파실 · 정밀 진단 및 시술">
+            <img src="ultrasound.jpg" alt="박종수신경외과의원 처치실 초음파실" loading="lazy" />
+          </button>
+          <button class="thumb-btn" data-src="xray.jpg" data-alt="박종수신경외과의원 디지털 X-ray 검사실" data-cap="X-ray 검사실 · 디지털 DRGEM 촬영 장비">
+            <img src="xray.jpg" alt="박종수신경외과의원 디지털 X-ray 검사실" loading="lazy" />
+          </button>
+          <button class="thumb-btn" data-src="bmd.jpg" data-alt="박종수신경외과의원 골밀도 검사실" data-cap="골밀도 검사실 · 정밀 골다공증 검사">
+            <img src="bmd.jpg" alt="박종수신경외과의원 골밀도 검사실" loading="lazy" />
+          </button>
+          <button class="thumb-btn" data-src="recovery.jpg" data-alt="박종수신경외과의원 회복실 수액실" data-cap="회복실 · 수액·물리치료 후 편안한 휴식 공간">
+            <img src="recovery.jpg" alt="박종수신경외과의원 회복실 수액실" loading="lazy" />
+          </button>
+          <button class="thumb-btn" data-src="manual_therapy.jpg" data-alt="박종수신경외과의원 도수치료실 체외충격파실" data-cap="도수치료실 · 체외충격파실 · 1:1 맞춤 치료 공간">
+            <img src="manual_therapy.jpg" alt="박종수신경외과의원 도수치료실 체외충격파실" loading="lazy" />
+          </button>
+          <button class="thumb-btn" data-src="pt_room.jpg" data-alt="박종수신경외과의원 물리치료실" data-cap="물리치료실 · 프라이빗 커튼형 치료 공간">
+            <img src="pt_room.jpg" alt="박종수신경외과의원 물리치료실" loading="lazy" />
           </button>
         </div>
       </div>
@@ -1070,16 +1123,24 @@
     });
 
     // Photo gallery switcher
+    const galleryMain = document.querySelector('.gallery-main');
     const mainImg = document.getElementById('gallery-active-img');
     const mainCap = document.getElementById('gallery-active-cap');
+    const setGallery = btn => {
+      document.querySelectorAll('.thumb-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      mainImg.src = btn.dataset.src;
+      if (btn.dataset.alt) mainImg.alt = btn.dataset.alt;
+      mainCap.textContent = btn.dataset.cap;
+      galleryMain.style.setProperty('--gallery-bg', 'url("' + btn.dataset.src + '")');
+    };
     document.querySelectorAll('.thumb-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
-        document.querySelectorAll('.thumb-btn').forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        mainImg.src = btn.dataset.src;
-        mainCap.textContent = btn.dataset.cap;
-      });
+      btn.addEventListener('click', () => setGallery(btn));
     });
+    const galleryInit = document.querySelector('.thumb-btn.active');
+    if (galleryInit) {
+      galleryMain.style.setProperty('--gallery-bg', 'url("' + galleryInit.dataset.src + '")');
+    }
   </script>
 </body>
 </html>
