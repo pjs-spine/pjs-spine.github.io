@@ -1,6 +1,14 @@
 <!DOCTYPE html>
 <html lang="ko" data-wide>
 <head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-F6M770JB5Q"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-F6M770JB5Q');
+  </script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="description" content="서울 강동구 명일역 3번 출구 도보 1분, 박종수신경외과의원 공식 홈페이지. 고려대학교 의학박사 신경외과 전문의 대표원장 책임진료. 허리·목디스크, 척추관 협착증, 관절 통증, 도수치료, 체외충격파, 일요일·공휴일 진료." />
@@ -1095,7 +1103,8 @@
 
     <footer>
       박종수신경외과의원 · 대표원장 박종수 · 서울특별시 강동구 양재대로 1638 상일빌딩 5층 · 02-476-0199<br>
-      <span style="display:inline-block;margin-top:6px;opacity:.85;">본 홈페이지는 의료법 및 의료광고 관련 규정을 준수하여 작성되었습니다.</span>
+      <span style="display:inline-block;margin-top:6px;opacity:.85;">본 홈페이지는 의료법 및 의료광고 관련 규정을 준수하여 작성되었습니다.</span><br>
+      <span style="display:inline-block;margin-top:4px;font-size:11px;opacity:.7;">방문 통계 분석을 위해 Google Analytics를 사용하며, 개인을 식별하는 정보는 수집하지 않습니다.</span>
     </footer>
   </main>
 
@@ -1141,6 +1150,27 @@
     if (galleryInit) {
       galleryMain.style.setProperty('--gallery-bg', 'url("' + galleryInit.dataset.src + '")');
     }
+  </script>
+  <script>
+    // GA4 주요 버튼 클릭 이벤트 추적 (전화 · 네이버 예약 · 네이버 톡톡 · 지도)
+    (function () {
+      document.addEventListener('click', function (e) {
+        var el = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+        if (!el || typeof gtag !== 'function') return;
+        var raw = el.getAttribute('href') || '';
+        var abs = el.href || raw;
+        var text = (el.innerText || el.textContent || '').trim().slice(0, 50);
+        if (raw.indexOf('tel:') === 0) {
+          gtag('event', 'click_phone', { link_url: raw, link_text: text });
+        } else if (abs.indexOf('booking.naver.com') !== -1) {
+          gtag('event', 'click_naver_booking', { link_url: abs, link_text: text });
+        } else if (abs.indexOf('talk.naver.com') !== -1) {
+          gtag('event', 'click_naver_talk', { link_url: abs, link_text: text });
+        } else if (abs.indexOf('map.naver.com') !== -1 || abs.indexOf('google.com/maps') !== -1 || abs.indexOf('maps.google.com') !== -1 || abs.indexOf('goo.gl') !== -1 || abs.indexOf('maps.app') !== -1) {
+          gtag('event', 'click_map', { link_url: abs, link_text: text });
+        }
+      }, true);
+    })();
   </script>
 </body>
 </html>
